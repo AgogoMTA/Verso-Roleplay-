@@ -43,4 +43,4 @@ _Ejemplos de lugares <mark style="color:red;">**no permitidos:**</mark>_&#x20;
 8. Al ser abatido dentro de algún enfrentamiento u rol relacionado, el jugador deberá olvidar todos los acontecimientos de la misma y, obviamente, <mark style="color:red;">**no podrá volver a integrarse.**</mark>
 9. Durante cualquier tipo de enfrentamiento u rol relacionado, no estarán permitidos los tiroteos entre jugadores dentro de vehículos; es necesario que ambos estén de pie para iniciar el tiroteo.
 10. No se permitirá que en el robo a un establecimiento (D1, Joyeria, banco) su huida sea meterse a un propiedad e interior (mansión o bases).
-11.
+11. Se tomará como justa razón de fuerza letal al momento de que una persona presente un arma de fuego (apuntando e disparando) hacia la policía en el cual puedan disparar para detener el peligro contra los oficiales.
