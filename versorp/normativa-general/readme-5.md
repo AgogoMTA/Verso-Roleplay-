@@ -52,7 +52,13 @@ El incumplimiento de cualquiera de las disposiciones aquí establecidas podrá d
 #### Precios Oficiales De Armas
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/PRECIO_ARMAS_VERSO_RP_TRULULU.png" alt="" width="563"><figcaption></figcaption></figure>
+| Precios de armas       | Precios de cargadores  |
+| ---------------------- | ---------------------- |
+| **AK-47:** 60 Millones | **AK-47:** 30 Millones |
+| **Tec-9:** 25 Millones | **Tec-9:** 12 Millones |
+| **Uzi:** 15 Millones   | **Uzi:** 7 Millones    |
+| **Colt:** 12 Millones  | **Colt:** 5 Millones   |
+| **Glock:** 20 Millones | **Glock:** 9 Millones  |
 
 {% hint style="info" %}
 **Vehículos Permitidos Para Actos Ilegales**
